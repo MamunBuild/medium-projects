@@ -1,0 +1,24 @@
+# C compiled files
+*.o
+*.obj
+*.exe
+*.out
+
+# JavaScript / Node.js
+node_modules/
+npm-debug.log*
+
+# Build directories
+build/
+dist/
+
+# Environment files
+.env
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
